@@ -18,3 +18,16 @@
 - الصيغة المشتركة بينهما: [`dossier-template.md`](persona-profiler-architect/references/dossier-template.md).
 - `[تقرير_الاتساق]` في مهارة التقمص يُخرج فجوات البروفايل بأرقام أقسامه، لتُمرَّر إلى مهارة التحليل فترفع إصدار البروفايل.
 - الـ System Prompt الناتج يعمل وحده أيضاً في Claude Projects أو Custom GPT أو Gemini Gems.
+
+## مهارات الفيديو
+
+| المهارة | ماذا تصنع | أدواتها |
+|---|---|---|
+| [`explainer-video-generator`](explainer-video-generator/SKILL.md) | فيديو شرح عمودي (شورت/ريلز): خرائط، أرقام، خط زمني، ترجمة ملوّنة | `scripts/build_short.py` |
+| [`whiteboard-video-generator`](whiteboard-video-generator/SKILL.md) | فيديو سبورة: يد حقيقية بقلم ترسم رسوماً ملوّنة مفصّلة | `scripts/build_whiteboard.py` |
+| [`historical-story-video-generator`](historical-story-video-generator/SKILL.md) | قصة تاريخية سينمائية عمودية: تركيب مقاطع Gemini/Veo أو صور ثابتة بمؤثرات | `scripts/assemble_story.py`، `scripts/gen_images.py` |
+| [`screen-tutorial-video-generator`](screen-tutorial-video-generator/SKILL.md) | شرح موقع أو برنامج بأسلوب تسجيل الشاشة: مؤشر ونقرات وتكبير | (يسجَّل بـ Playwright ويُركَّب بـ HyperFrames) |
+
+- كلها تُخرج الفيديو محلياً بـ [HyperFrames](https://www.npmjs.com/package/hyperframes) (`npx hyperframes check | snapshot | render`).
+- تشترك في خط Readex Pro العربي داخل `explainer-video-generator/assets/fonts`، فاحفظي المجلدات الأربعة معاً.
+- الإعداد في ChatGPT وGemini وQwen: [`explainer-video-generator/platforms/README.md`](explainer-video-generator/platforms/README.md).
