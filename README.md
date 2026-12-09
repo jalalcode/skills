@@ -27,6 +27,7 @@
 | [`whiteboard-video-generator`](whiteboard-video-generator/SKILL.md) | فيديو سبورة: يد حقيقية بقلم ترسم رسوماً ملوّنة مفصّلة | `scripts/build_whiteboard.py` |
 | [`historical-story-video-generator`](historical-story-video-generator/SKILL.md) | قصة تاريخية سينمائية عمودية: تركيب مقاطع Gemini/Veo أو صور ثابتة بمؤثرات | `scripts/assemble_story.py`، `scripts/gen_images.py` |
 | [`screen-tutorial-video-generator`](screen-tutorial-video-generator/SKILL.md) | شرح موقع أو برنامج بأسلوب تسجيل الشاشة: مؤشر ونقرات وتكبير | (يسجَّل بـ Playwright ويُركَّب بـ HyperFrames) |
+| [`interactive-ai-video-editor`](interactive-ai-video-editor/SKILL.md) | مخرج ومونتير برمجي تفاعلي: من الفكرة إلى فيديو كامل على 6 مراحل بالأسئلة والموافقات (Remotion أو HyperFrames أو بايثون) | `scripts/transcribe_words.py` |
 | [`interactive-ai-video-editor`](interactive-ai-video-editor/SKILL.md) | مخرج ومونتير برمجي تفاعلي: 6 مراحل بالأسئلة والموافقات (استكشاف، سكريبت، صوت ومزامنة كلمة بكلمة، هوية بصرية، كود كامل، تعديلات مجمّعة) | Remotion أو HyperFrames أو Python، `scripts/transcribe_words.py` |
 
 - كلها تُخرج الفيديو محلياً بـ [HyperFrames](https://www.npmjs.com/package/hyperframes) (`npx hyperframes check | snapshot | render`).
