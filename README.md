@@ -31,3 +31,9 @@
 - كلها تُخرج الفيديو محلياً بـ [HyperFrames](https://www.npmjs.com/package/hyperframes) (`npx hyperframes check | snapshot | render`).
 - تشترك في خط Readex Pro العربي داخل `explainer-video-generator/assets/fonts`، فاحفظي المجلدات الأربعة معاً.
 - الإعداد في ChatGPT وGemini وQwen: [`explainer-video-generator/platforms/README.md`](explainer-video-generator/platforms/README.md).
+
+## مهارات عامة
+
+| المهارة | ماذا تصنع |
+|---|---|
+| [`phone-cleanup-guide`](phone-cleanup-guide/SKILL.md) | قائمة تنظيف للجوال (أندرويد وآيفون) مرتبة حسب الأثر: تحرير المساحة، تسريع الجهاز، إزالة الإعلانات، مع نسخ احتياطي قبل أي حذف |
